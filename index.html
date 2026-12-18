@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A small data-driven stationery shop with a working shopping cart." />
+    <title>Paper & Pixel — Mini Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <div class="announcement">FLAT ₹200 OFF ON ORDERS ABOVE ₹999 <span>•</span> USE CODE: PIXEL200</div>
+    <main class="shop-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Paper and Pixel home"><span class="brand-mark" aria-hidden="true">✦</span><span>paper<span class="brand-dot">&</span>pixel</span></a>
+        <nav class="top-nav" aria-label="Main navigation"><a href="#catalogue-title">New arrivals</a><a href="#catalogue-title">Men</a><a href="#catalogue-title">Women</a><a href="#catalogue-title">Accessories</a></nav>
+        <div class="header-actions"><button class="header-icon" type="button" aria-label="Search">⌕</button><button class="cart-button" id="cart-button" type="button" aria-label="Open shopping cart"><span aria-hidden="true">🛒</span> Cart <b id="cart-count">0</b></button></div>
+      </header>
+
+      <section class="hero" id="top">
+        <p class="eyebrow">THE EVERYDAY STREET EDIT</p>
+        <h1>Wear your<br /><em>story out.</em></h1>
+        <p class="intro">Graphic fits, easy layers and small details<br class="desktop-break" /> made for your main-character days.</p>
+      </section>
+
+      <section class="catalogue" aria-labelledby="catalogue-title">
+        <div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2 id="catalogue-title">Shop the desk</h2></div><span class="item-count" id="item-count"></span></div>
+        <div class="filter-bar" id="filter-bar" aria-label="Filter products"></div>
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+
+      <footer><span aria-hidden="true">✦</span> Paper & Pixel <span class="footer-dot">•</span> Demo shop — no payment is taken</footer>
+    </main>
+
+    <aside class="cart-panel" id="cart-panel" aria-labelledby="cart-title" aria-hidden="true">
+      <div class="panel-head"><div><p class="eyebrow">YOUR SELECTION</p><h2 id="cart-title">Shopping cart</h2></div><button class="icon-button" id="close-cart" type="button" aria-label="Close cart">×</button></div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-summary" id="cart-summary"></div>
+      <button class="checkout-button" id="checkout-button" type="button" disabled>Preview checkout</button>
+      <p class="demo-note">Demo only. No payment or card details are requested.</p>
+    </aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+
+    <dialog class="checkout-dialog" id="checkout-dialog">
+      <button class="icon-button dialog-close" id="close-dialog" type="button" aria-label="Close checkout preview">×</button>
+      <p class="eyebrow">CHECKOUT PREVIEW</p><h2>Ready when you are.</h2>
+      <p class="dialog-copy">This is a demonstration checkout. No order will be placed and no payment details are collected.</p>
+      <div id="checkout-details"></div>
+      <button class="checkout-button" id="done-button" type="button">Back to shop</button>
+    </dialog>
+  </body>
+</html>
